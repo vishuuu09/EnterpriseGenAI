@@ -1,0 +1,24 @@
+# EnterpriseGenAI - gitignore
+# ==========================
+# Exclude environment files from version control
+.env
+*.env.*
+.env.example  # Keep .env.example tracked, but exclude actual .env files
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.env.local
+
+# Database
+*.db
+test.db
+
+# Distribution
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,77 @@
+# Environment variables and secrets
+.env
+.env.local
+*.env*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+**/.pythonpyc
+venv/
+env/
+.env/
+
+# Project specific
+data/uploads/
+data/chroma/
+# Keep the example environment template, but never upload real environment files
+!.env.example
+
+# Local data, uploaded documents and backups
+backend/data/
+data/
+backup_rag_*/
+**/uploads/
+evaluation/datasets/
+
+# Local credentials and credential test scripts
+test_creds.py
+
+# Python test and lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and generated builds
+node_modules/
+dist/
+build/
+
+# Local databases and runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Temporarily excluded until all values are verified
+.env.example
+
+# Local temporary artifacts
+/=1.5.0
+/cd
+/async_indexing_test_20261229.txt
+
+# Backup and previous source versions
+*.backup
+*.backup_*
+*.bak
+*_before_*.py
+*backup_before*.py
+pipeline_backup_*.py
+
+# Local test documents and outputs
+backend/test_docs/
+backend/pytest_output.txt
+
+# Local debugging artifacts
+async_indexing_test_*.txt
+
+# Temporarily excluded pending database credential cleanup
+/docker-compose.yml
